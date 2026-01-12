@@ -1,0 +1,87 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "AR 实体书阅读助手"
+			}
+		},
+		{
+			"path": "pages/result/index",
+			"style": {
+				"navigationBarTitleText": "识别结果",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/history/index",
+			"style": {
+				"navigationBarTitleText": "历史记录",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/bookshelf/index",
+			"style": {
+				"navigationBarTitleText": "AR 3D书架",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#0f172a",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/chat/index",
+			"style": {
+				"navigationBarTitleText": "AI 伴读",
+				"navigationBarBackgroundColor": "#0f172a",
+				"navigationBarTextStyle": "white",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				}
+			}
+		},
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationBarBackgroundColor": "#0f172a",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/note/edit",
+			"style": {
+				"navigationBarTitleText": "读书笔记",
+				"navigationBarBackgroundColor": "#0f172a",
+				"navigationBarTextStyle": "white",
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				}
+			}
+		},
+		{
+			"path": "pages/profile/index",
+			"style": {
+				"navigationBarTitleText": "个人中心",
+				"navigationBarBackgroundColor": "#0f172a",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/highlights/index",
+			"style": {
+				"navigationBarTitleText": "书摘收藏",
+				"navigationBarBackgroundColor": "#0f172a",
+				"navigationBarTextStyle": "white"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

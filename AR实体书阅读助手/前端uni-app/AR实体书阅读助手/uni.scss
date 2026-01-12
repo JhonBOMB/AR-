@@ -1,0 +1,40 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ * ... (保留原有变量)
+ */
+
+/* 颜色变量 */
+$uni-color-primary: #6366f1; // Indigo 500
+$uni-color-success: #22c55e; // Green 500
+$uni-color-warning: #f59e0b; // Amber 500
+$uni-color-error: #ef4444;   // Red 500
+
+/* Premium Dark Theme Variables */
+$app-bg: #0f172a;           // Slate 900
+$app-text-main: #f8fafc;    // Slate 50
+$app-text-sub: #94a3b8;     // Slate 400
+$app-text-muted: #64748b;   // Slate 500
+
+$card-bg: rgba(30, 41, 59, 0.7); // Slate 800 with opacity
+$card-border: rgba(148, 163, 184, 0.1);
+
+/* Glassmorphism Mixin */
+@mixin glass-effect {
+  background: rgba(30, 41, 59, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10rpx); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-glow {
+  0% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.4); }
+  70% { box-shadow: 0 0 0 10rpx rgba(99, 102, 241, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+}
